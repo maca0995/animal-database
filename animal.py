@@ -18,4 +18,8 @@ class Animal:
             print("iha")
         else:
             print("neznamy zvuk")
-
+try:
+    vek = int(input("zadej věk"))
+    print (vek)
+except:
+    print("chyba!")
