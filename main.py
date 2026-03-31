@@ -14,6 +14,23 @@ try:
 
 except ValueError:
     print ("Musiš zadat číslo!")
+print("-----vlastní zvíře-----")
+
+jméno=input("zadej jmeno zvirete:")
+druh=input("zadej druh zvirete")
+
+try:
+    vek=int(input("zadej vek zvirete:"))
+    moje_zvire = Animal(jméno, druh, vek)
+
+    print("vytvorene zvire:")
+    moje_zvire.info()
+    moje_zvire.make_sound()
+
+except ValueError:
+    print("Vek musi byt cislo!")
+
+
 
 
 
